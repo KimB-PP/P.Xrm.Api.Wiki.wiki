@@ -1,9 +1,6 @@
 **Versioning Build:** [![Build Status](https://peterpilot.visualstudio.com/PP.Xrm/_apis/build/status/PP.Xrm%20Release?branchName=master)](https://peterpilot.visualstudio.com/PP.Xrm/_build/latest?definitionId=6&branchName=master) **Test Build:** [![Build Status](https://peterpilot.visualstudio.com/PP.Xrm/_apis/build/status/PP.Xrm?branchName=master)](https://peterpilot.visualstudio.com/PP.Xrm/_build/latest?definitionId=5&branchName=master)
-# Documentation
 
-
-
-## Introduction
+# Introduction
 In short this instance is a wrapper for a standard HttpClient that points to CRM Web API.
 The wrapper contains several extensions for the most used scenarios which makes development with the CRM Web API less verbose and hopefully easier.
 You can always use the HttpClient directly by specifying your requests manually.
